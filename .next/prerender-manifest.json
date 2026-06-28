@@ -1,0 +1,36 @@
+{
+  "version": 4,
+  "routes": {
+    "/": {
+      "experimentalBypassFor": [
+        {
+          "type": "header",
+          "key": "Next-Action"
+        },
+        {
+          "type": "header",
+          "key": "content-type",
+          "value": "multipart/form-data;.*"
+        }
+      ],
+      "initialRevalidateSeconds": false,
+      "srcRoute": "/",
+      "dataRoute": "/index.rsc",
+      "allowHeader": [
+        "host",
+        "x-matched-path",
+        "x-prerender-revalidate",
+        "x-prerender-revalidate-if-generated",
+        "x-next-revalidated-tags",
+        "x-next-revalidate-tag-token"
+      ]
+    }
+  },
+  "dynamicRoutes": {},
+  "notFoundRoutes": [],
+  "preview": {
+    "previewModeId": "135ba5ccb18ab1371fc7b752a6934b18",
+    "previewModeSigningKey": "86113f71751530b85e0f181c5ad96eb2cc5f7eab57a8228b4af58c1b7bc9b392",
+    "previewModeEncryptionKey": "4bb75f2ae4c4a0ab67199ffbd7d2efcdc027596d50c167c7c771e04954cafe13"
+  }
+}

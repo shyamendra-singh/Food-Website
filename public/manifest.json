@@ -1,0 +1,17 @@
+{
+  "name": "घर जैसा स्वाद",
+  "short_name": "घर जैसा स्वाद",
+  "description": "आगरा और आसपास के गांवों के लिए ताज़ा, शुद्ध और स्वादिष्ट घरेलू भोजन।",
+  "theme_color": "#E65100",
+  "background_color": "#FFF8F2",
+  "display": "standalone",
+  "scope": "/",
+  "start_url": "/",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}
